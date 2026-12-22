@@ -1,5 +1,4 @@
--- Personal Finance Tracker: 30 SQL query tasks (MySQL 8.0)
-USE personal_finance_tracker;
+USE personal_finance_tracking_system;
 
 -- Q1. Display only user names and their cities.
 SELECT user_name, city FROM users;
@@ -214,4 +213,7 @@ FROM user_balance ub
 JOIN users u ON u.user_id = ub.user_id
 WHERE ub.total_balance > 100000
 ORDER BY ub.total_balance DESC;
+
+
+
 
