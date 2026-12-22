@@ -1,10 +1,10 @@
 -- =====================================================================
---  Personal Finance Tracker  |  MySQL 8.0
+--  Personal Finance Tracking System  |  MySQL 8.0
 --  Creates the database, 7 tables and sample data (Jan - Jun 2026)
 -- =====================================================================
 
-CREATE DATABASE personal_finance_tracker;
-USE personal_finance_tracker;
+CREATE DATABASE personal_finance_tracking_system;
+USE personal_finance_tracking_system;
 
 -- 1. USERS --------------------------------------------------------------
 CREATE TABLE users (
