@@ -3,7 +3,6 @@
 --  Creates the database, 7 tables and sample data (Jan - Jun 2026)
 -- =====================================================================
 
-DROP DATABASE IF EXISTS personal_finance_tracker;
 CREATE DATABASE personal_finance_tracker;
 USE personal_finance_tracker;
 
